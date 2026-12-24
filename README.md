@@ -98,3 +98,9 @@ systemctl --user status go-todo-reminder.timer
 ```
 
 Reference unit templates are also included in `systemd/go-todo-reminder.service` and `systemd/go-todo-reminder.timer`.
+
+## Compatibility & Tested Environment
+
+- **Tested:** Ubuntu 26.04.1 LTS toolbox container running on Fedora 45.
+- **Not tested:** Windows and macOS (background reminder timers rely on Linux `systemd` user units, so Windows/macOS are currently unsupported/untested).
+
