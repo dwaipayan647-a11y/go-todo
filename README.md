@@ -30,6 +30,23 @@ To uninstall `go-todo` (removes the binary, disables background reminders, clean
 ./uninstall.sh
 ```
 
+## Pre-built Binary (GitHub Releases)
+
+Download `go-todo-linux-amd64` (or `go-todo-linux-arm64`) from the [Releases](https://github.com/dwaipayan647-a11y/go-todo/releases) page:
+
+```bash
+mkdir -p ~/.local/bin
+mv go-todo-linux-amd64 ~/.local/bin/go-todo
+chmod +x ~/.local/bin/go-todo
+```
+
+To publish a new release (built and uploaded automatically by `.github/workflows/release.yml`):
+
+```bash
+git tag v0.1.0
+git push origin v0.1.0
+```
+
 ## Manual Build
 
 ```bash
