@@ -1,0 +1,12 @@
+# Built binary
+/go-todo
+
+# Local SQLite database files
+*.db
+*.db-wal
+*.db-shm
+
+# OS / editor files
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run go-todo reminder check every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=5s
+Persistent=true
+Unit=go-todo-reminder.service
+
+[Install]
+WantedBy=timers.target

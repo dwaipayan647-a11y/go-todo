@@ -1,0 +1,7 @@
+[Unit]
+Description=go-todo Reminder Checker and Alarm
+After=graphical-session.target sound.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/go-todo check-reminders
